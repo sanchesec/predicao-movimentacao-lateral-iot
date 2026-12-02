@@ -1,4 +1,4 @@
-# Predição de movimentação lateral e controle de acesso adaptativo em redes industriais de IoT
+# predição-movimentação-lateral-iot
 
 Projeto de iniciação científica em Engenharia da Computação na UniFECAF. A pesquisa investiga se os registros de comunicação entre dispositivos industriais permitem antecipar uma tentativa de acesso indevido e orientar restrições que preservem os serviços essenciais.
 
@@ -6,7 +6,7 @@ Projeto de iniciação científica em Engenharia da Computação na UniFECAF. A 
 
 ## Pergunta de pesquisa provisória
 
-Em uma rede industrial de IoT, uma política de microsegmentação que considera o risco previsto consegue reduzir as comunicações indevidas permitidas sem prejudicar o cumprimento dos prazos das mensagens essenciais, em comparação com uma política fixa?
+Em uma rede industrial de Internet das Coisas (IoT), uma política de microsegmentação que considera o risco previsto consegue reduzir as comunicações indevidas permitidas sem prejudicar o cumprimento dos prazos das mensagens essenciais, em comparação com uma política fixa?
 
 Por exemplo, um sensor envia medições periódicas a um controlador. Uma comunicação com um destino incomum pode decorrer de manutenção autorizada. Para avaliar uma restrição, será preciso conhecer a função dos equipamentos, os fluxos esperados e o prazo de entrega dessas medições.
 
